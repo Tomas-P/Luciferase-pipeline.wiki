@@ -1,11 +1,12 @@
-### Assumed skills
+## Assumed skills
 This guide assumes you know how to install software, how to edit text files, and the basics of XML.
-### If you have not done so already
+## If you have not done so already
 First, install Python 3.5 or later on your computer using your preferred method.
 Second, install Fiji on your computer
-### Install
+## Install
 Download the repository to your computer, and unpack it to the folder where you want the program installed
-### Set up
+## Set up
+### Configuring settings in the file "info.xml"
 Using a text editor, open info.xml and complete the following edits:
 * Change the contents of the "csv" element to be a filename ending in ".csv" where you want the program to store plant measurements.
 * Change the content of the "images" element to the folder containing the image sequence you want to analyze using the pipeline.
@@ -15,9 +16,13 @@ Using a text editor, open info.xml and complete the following edits:
 * Change the content of the "bgcsv" element to a filename ending with ".csv" where you want the program to store averages of the background region.
 
 Note that all folders and filenames are fully qualified paths and use forward slashes. Make sure to use this convention to ensure the program's correct operation.
-Next, open groups.xml. Look at the existing "group" elements to see how they are arranged. Delete the out of the groups.xml file. For every group of plants you have, create a group element, where each group's "number" element is a unique integer, the "lower" element is the index of the first member in the group in the file at the filename in info.xml at "ROI_archive," (referred to herein as the ROI archive, more on that later), and the "higher" element is the index of the last member in the group in the ROI archive.
 
+### Defining groups in the "groups.xml" file
+Open groups.xml. Look at the existing "group" elements to see how they are arranged. Delete the out of the groups.xml file. For every group of plants you have, create a group element, where each group's "number" element is a unique integer, the "lower" element is the index of the first member in the group in the file at the filename in info.xml at "ROI_archive," (referred to herein as the ROI archive, more on that later), and the "higher" element is the index of the last member in the group in the ROI archive.
+
+### Make the pipeline match your system
 Finally, open the main.py file, and find the string "ImageJ-linux64". If you are using a 32 bit computer, replace the 64 in the string with 32. If you are using a windows computer, replace the "linux" in the string with "win".
 
-You have now Installed and Setup the Pipeline!
+### Complete
+You have now installed the pipeline!
 
