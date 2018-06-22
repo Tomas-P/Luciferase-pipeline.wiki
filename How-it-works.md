@@ -18,7 +18,7 @@ The program creates a binary mask image using the Robust Automatic Threshold Sel
 ### Measurements
 The program sets the measurements in Fiji to area (total area), mean (average pixel value), percent area (percentage of nonzero pixels), and slice number (position in the stack where the measurement was taken). It then measures this for each ROI in a user created archive. This information is then saved to a csv file.
 ### Exiting Fiji
-Once these steps are done, the program does not progress until the user closes Fiji. Once they do, execution continues.
+Once these steps are done, the program closes all windows in Fiji and exits the Fiji application, allowing processing to continue without user intervention.
 ## Python 3 steps
 ### Removing noise
 Now that Fiji is closed, processing can continue in Python 3 land. The program reads in information from the two csv files the Fiji step wrote to. Using the %Area, Area, and Mean, the program is able to calculate what the average of each ROI at each time point is if pixels with the value of zero are removed. These pixels with value zero are the pixels marked as not data in the RATS plug-in from an earlier step. This means that they should be discounted, and they are. The reason it is possible to calculate the average of only the data pixels is the following:
