@@ -7,5 +7,6 @@
 6. Once you close the graph, you will notice a prompt of the form `Any interesting groups?`
 7. Type any group numbers you have that are interesting, if any.
 8. Wait for the program to run
+
 The first group's graph will be displayed. Close that graph to see the next group's graph, and so on.
 Once you have closed each graph, the program will exit.
