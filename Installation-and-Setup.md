@@ -2,7 +2,8 @@
 This guide assumes you know how to install software, how to edit text files, basic use of ImageJ, and the basics of XML.
 ## If you have not done so already
 First, install Python 3.5 or later on your computer using your preferred method.
-Second, install Fiji on your computer
+Second, install Fiji on your computer.
+Install the numpy, pandas, and matplotlib python libraries on computer.
 ## Install
 Download the repository to your computer, and unpack it to the folder where you want the program installed
 ## Create regions of interest (ROI s)
