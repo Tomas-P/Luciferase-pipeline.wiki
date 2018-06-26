@@ -5,4 +5,5 @@ The pipeline takes a folder with a sequence of 16 bit gray-scale images as input
 This wiki contains instructions on how to install, set up, and run the pipeline.
 
 An example of the program's output:
+
 ![Plant intensity graph](https://github.com/Tomas-P/Luciferase-pipeline/blob/master/figures/general_output.png)
