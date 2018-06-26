@@ -1,7 +1,8 @@
 ## Assumed skills
 This guide assumes you know how to install software, how to edit text files, basic use of ImageJ, and the basics of XML. It also assumes you are using a 64 bit Linux computer
 ## Install dependencies
-
+Give execution status to the dependency_install.sh script by running `chmod +x dependency_install.sh`
+Run dependency_install.sh
 ## Install
 Download the repository to your computer, and unpack it to the folder where you want the program installed
 ## Create regions of interest (ROI s)
