@@ -14,7 +14,7 @@ The program registers the stack using the Linear Stack Alignment with SIFT plug-
 ### Background measurement
 The program measures the average of a user defined background region throughout the course of the stack. This information is saved in a csv file for a later program stage, then discarded
 ### Masking
-The program creates a binary mask image using the Robust Automatic Threshold Selection(RATS) plug-in. This mask is converted from 8-bit to 16-bit in such a way that on pixels have the value of 2<sup>16</sup>-1 while off pixels have the value zero. The mask and stack are then combined in an AND operation, which have the effect of preserving all data pixels (all white pixels in the mask) while removing all non-data pixels (all black pixels in the mask).
+The program creates a binary mask image using the Robust Automatic Threshold Selection(RATS) plug-in. This mask is converted from 8-bit to 16-bit in such a way that on pixels have the value of 2<sup>16</sup>-1 while off pixels have the value zero. A median filter is then run on the mask image to remove noise pixels from edge regions. The mask and stack are then combined in an AND operation, which have the effect of preserving all data pixels (all white pixels in the mask) while removing all non-data pixels (all black pixels in the mask).
 ### Measurements
 The program sets the measurements in Fiji to area (total area), mean (average pixel value), percent area (percentage of nonzero pixels), and slice number (position in the stack where the measurement was taken). It then measures this for each ROI in a user created archive. This information is then saved to a csv file.
 ### Exiting Fiji
