@@ -1,1 +1,1 @@
-Welcome to the Luciferase-pipeline wiki!
+The wiki is where instructions for installation and use of the pipeline can be found, along with additional information.
